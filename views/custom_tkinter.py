@@ -12,7 +12,7 @@ class Ctk_UI_Main(ctk.CTk):
         super().__init__()
         self.excepts = excepts
         self.obj_dice_controller = obj_dice_controller
-        self.title("RPGToolKit by FelipeDevCS")
+        self.title("RPGToolKit")
         self.geometry("800x600")
         self.grid_columnconfigure(0, weight=1)
         self.grid_rowconfigure(0, weight=1)

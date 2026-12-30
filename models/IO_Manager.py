@@ -2,7 +2,7 @@ import pathlib
 import platformdirs
 
 class historical_IO:
-    def __init__(self, obj_dice_model,excepts):
+    def __init__(self, obj_dice_model, excepts):
         self.obj_dice_model = obj_dice_model
         #Fazer uma forma disso ser definido em um arquivo a parte (save_directory é a definição do local onde vai ser salvo o hisorico)
         self._program_user_data_path = platformdirs.user_data_path("RPGToolKit", appauthor=False)
@@ -75,14 +75,7 @@ class historical_IO:
                     
                historical_matrix.append(dice_list)
                     
-                    
-                            
-            #historical_matrix.append(dice_list)
-               #print(dice_list)
-            return historical_matrix
-               
-
-                
+            return historical_matrix       
 
 
     def export_historical_txt(self):
@@ -96,6 +89,16 @@ class historical_IO:
     def export_historical_csv(self):
             pass
 
+
+class config_IO:
+    def __init__(self, obj_dice_model, excepts):
+        self.obj_dice_model = obj_dice_model
+        self._program_user_data_path = platformdirs.user_data_path("RPGToolKit", appauthor=False)
+        self._program_root = pathlib.Path(__file__).resolve().parent.parent
+        self._excepts = excepts
+
+        #O self.sort_historical
+    pass
 
     
     

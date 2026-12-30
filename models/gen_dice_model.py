@@ -30,15 +30,14 @@ class gen_dice_model():
 
         i = 0
         j = 0
-        self._dices_generated_first_to_last = dices_generated_last_to_first[::-1]
         if len(copy_last_to_first_dice) > 1:
             for i in range(len(copy_last_to_first_dice)-1):
                 for j in range(len(copy_last_to_first_dice)-1-i):
                     if copy_last_to_first_dice[j][0] < copy_last_to_first_dice[j+1][0]:
                         copy_last_to_first_dice[j], copy_last_to_first_dice[j+1] = copy_last_to_first_dice[j+1] , copy_last_to_first_dice[j]
             #Reatribui todos os valores substituido pela ordenação depois ver se tem como otimizar solução provisoria
-            self._dices_generated_largest_to_small[:] = copy_last_to_first_dice
-
+        
+        self._dices_generated_largest_to_small[:] = copy_last_to_first_dice
         self._dices_generated_small_to_largest = copy_last_to_first_dice[::-1]
 
 

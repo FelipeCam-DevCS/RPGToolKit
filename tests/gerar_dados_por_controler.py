@@ -1,12 +1,12 @@
 import models.gen_dice_model
 import controllers.gen_dice_controller
-import models.export_import_historical_model
+import models.IO_Manager
 import excepts.excepts
 
 exp = excepts.excepts
 gdm = models.gen_dice_model.gen_dice_model()
 crdc = controllers.gen_dice_controller.ran_dice_controller(gdm)
-ioh = models.export_import_historical_model.historical_IO(gdm, exp)
+ioh = models.IO_Manager.historical_IO(gdm, exp)
 gdm.set_obj_historical_IO(obj_historical_IO = ioh)
 
 
